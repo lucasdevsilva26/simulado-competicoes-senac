@@ -69,3 +69,11 @@
 ## Mapa de Navegação
 
 <img src="./public/especificacaoImages/mapa_de_navegacao.png" width="500px">
+
+## Justificativa de Desing
+
+A plataforma tem como fonte principal a "Inter", considerada uma fonte padrão de diversas aplicações, com os seguintes pesos: Semi-Bold, Bold, Extra-Bold. E com escalas acima de 18px ou 14px em caso de negrito, recomendação da W3C. Facilitando a leitura do público idoso durante o uso da plataforma.
+
+A cor principal escolhida foi a azul, (conhecida como blue-500 no Bootstrap 5 UI Kit), reforçando ao usuário que o sistema possui segurança durante toda sua funcionabilidade. Para erros foi escolhido o vermelho e para acertos a cor verde, uso padrão de diversas aplicações, para links foi utilizado o roxo, uso padrão e também uma cor utilizada apenas para está função, facilitando a identificação.
+
+Para todos os botões com sentido menos objetivo existem ícones ao lado, facilitando a identificação e reconhecimento das páginas e funções.

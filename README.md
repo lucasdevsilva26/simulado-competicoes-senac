@@ -4,6 +4,10 @@
 
 A Vida+Fácil é uma plataforma da startup fictícia chamada InovaVida Digital, ela permite o usuário acessar conteúdos educativos, facilidade em agendar atendimentos e o registro de indicadores de saúde, auxiliando na rotina de cuidados de saúde de pacientes, com foco no público idoso.
 
+## Link do Protótipo Do Figma
+
+https://www.figma.com/design/xVKcUOTdsEkFuxTy3qpzpV/Simulado-Competi%C3%A7%C3%B5es-Senac?node-id=5504-57&t=QEsJ1yK3FQNdbuKT-1
+
 ## Tecnologias Utilizadas
 
 ### Figma
