@@ -77,3 +77,11 @@ A plataforma tem como fonte principal a "Inter", considerada uma fonte padrão d
 A cor principal escolhida foi a azul, (conhecida como blue-500 no Bootstrap 5 UI Kit), reforçando ao usuário que o sistema possui segurança durante toda sua funcionabilidade. Para erros foi escolhido o vermelho e para acertos a cor verde, uso padrão de diversas aplicações, para links foi utilizado o roxo, uso padrão e também uma cor utilizada apenas para está função, facilitando a identificação.
 
 Para todos os botões com sentido menos objetivo existem ícones ao lado, facilitando a identificação e reconhecimento das páginas e funções.
+
+## Diagrama de Classes
+
+<img src="./public/especificacaoImages/diagrama_de_classes.png" width="600px" style="border-radius:10px">
+
+## Diagrama de Entidade e Relacionamento (DER)
+
+<img src="./public/especificacaoImages/der.png" width="600px" style="border-radius:10px">

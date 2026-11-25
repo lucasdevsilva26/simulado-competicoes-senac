@@ -94,7 +94,7 @@ Fonte: https://en.wikipedia.org/wiki/Swagger_(software)
 
 <img src="./public/readmeLogos/HeidiSQL_logo_image.png" width="100px">
 
-HeidiSQL é uma ferramenta de administração gratuita e de código aberto para MariaDB, MySQL, bem como Microsoft SQL Server, POstgreSQL e SQLite.
+HeidiSQL é uma ferramenta de administração gratuita e de código aberto para MariaDB, MySQL, bem como Microsoft SQL Server, PostgreSQL e SQLite.
 
 Fonte: https://en.wikipedia.org/wiki/HeidiSQL
 
@@ -129,7 +129,7 @@ https://mit-license.org/
 ### È recomendado a instalação e configuração padrão dos seguintes programas:
 
 - Visual Studio Code
-- Docker
+- Docker Descktop
 - HeidiSQL
 
 ---
@@ -138,20 +138,130 @@ Link do Repositório do GitHub: https://github.com/lucasdevsilva26/simulado-comp
 
 ---
 
-1. Após abrir o repositório pressione o botão Code:
+### Como configurar o projeto no Visual Studio Code
 
-<img src="./public/tutorialImages/step1.png" width="500px">
+- Após abrir o repositório pressione o botão Code:
 
-2. Selecione a opção Download ZIP:
+   <img src="./public/tutorialImages/step1.png" width="500px">
 
-<img src="./public/tutorialImages/step2.png" width="500px">
+- Selecione a opção Download ZIP:
 
-3. Faça a extração de todos os arquivos:
+    <img src="./public/tutorialImages/step2.png" width="500px">
 
-<img src="./public/tutorialImages/step3.png" width="500px">
+- Faça a extração de todos os arquivos:
 
-4. Abra o seletor de opções com o botão direito e selecione Abrir com Code:
+    <img src="./public/tutorialImages/step3.png" width="500px">
 
-<img src="./public/tutorialImages/step4.png" width="500px">
+- Abra o seletor de opções com o botão direito e selecione Abrir com Code:
+
+    <img src="./public/tutorialImages/step4.png" width="500px">
+
+---
+
+### Como configurar o projeto no Docker
+
+---
+
+- Após abrir o Docker Descktop abra a área **Images**:
+
+    <img src="./public/tutorialImages/step5.png" width="500px">
+
+---
+
+- Clique no botão **Search Images To Run**:
+
+    <img src="./public/tutorialImages/step6.png" width="500px">
+
+---
+
+- Pesquise por **MariaDB**:
+
+    <img src="./public/tutorialImages/step7.png" width="500px">
+
+---
+
+- Selecione **mariadb** e Clique no botão **Pull**:
+
+    <img src="./public/tutorialImages/step8.png" width="500px">
+
+---
+
+- Clique para executar a **Image**:
+
+  <img src="./public/tutorialImages/step9.png" width="500px">
+
+---
+
+- Abra a aba **Optional settings**:
+
+    <img src="./public/tutorialImages/step10.png" width="500px">
+
+---
+
+- Preencha os campos de acordo com a Imagem e pressione o botão **Run**:
+
+    <img src="./public/tutorialImages/step11.png" width="500px">
+
+---
+
+- Execute o **Container** criado:
+
+    <img src="./public/tutorialImages/step12.png" width="500px">
+
+### Como configurar o projeto no HeidiSQL
+
+---
+
+- Após abrir o HeidiSQL aperte o botão **Nova**:
+
+    <img src="./public/tutorialImages/step13.png" width="500px">
+
+---
+
+- Preencha os campos destacados e pressione o botão **Abrir**:
+
+    <img src="./public/tutorialImages/step14.png" width="500px">
+
+---
+
+- Caso surja esta notificação, escolha a opção **Sim**:
+
+    <img src="./public/tutorialImages/step15.png" width="500px">
+
+---
+
+- Acesse a aba **Arquivo**:
+
+    <img src="./public/tutorialImages/step16.png" width="500px">
+
+---
+
+- Selecione a opção **Carregar Arquivo**:
+
+    <img src="./public/tutorialImages/step17.png" width="500px">
+
+---
+
+- Acesse a pasta **sql** presente no arquivo do projeto adquirido anteriormente:
+
+    <img src="./public/tutorialImages/step18.png" width="500px">
+
+---
+
+- Logo após escolha o arquivo **script.sql**:
+
+    <img src="./public/tutorialImages/step19.png" width="500px">
+
+---
+
+- Caso está notificaçã oseja exibida, selecione a opção **Sim**:
+
+    <img src="./public/tutorialImages/step20.png" width="500px">
+
+---
+
+- Agora com o **HeidiSQL** com acesso ao arquivo, execute o **script.js**:
+
+    <img src="./public/tutorialImages/step21.png" width="500px">
 
 ---
