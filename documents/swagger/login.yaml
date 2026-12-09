@@ -1,0 +1,37 @@
+/api/login:
+  post:
+    tags: [Autenticação]
+    summary: Login
+    description: Verifica credenciais enviadas e permite a entrada junto à adição de um token de acesso em seus Cookies.
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+              - user
+            properties:
+              user:
+                type: object
+                required:
+                  - email
+                  - senha
+                properties:
+                  email:
+                    type: string
+                    description: Digite seu email
+                    example: joao@email.com
+                  senha:
+                    type: string
+                    description: Digite sua senha
+                    example: senha123
+    responses:
+      200:
+        description: E-mail e senha autenticados, acesso liberado.
+      400:
+        description: Um ou mais dados enviados inválidos.
+      404:
+        description: Este e-mail não foi cadastrado.
+      401:
+        description: Senha incorreta.

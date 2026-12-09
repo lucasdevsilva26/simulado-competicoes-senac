@@ -1,0 +1,62 @@
+/api/marcadores:
+  post:
+    tags: [Marcadores]
+    summary: Consultar marcadores
+    description: Busca os marcadores do usuário autenticado na data informada. Caso não existam registros para essa data, cria um novo registro automaticamente.
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+              - date
+            properties:
+              date:
+                type: string
+                description: Data para consultar ou criar os marcadores.
+                example: "2026-12-08"
+    responses:
+      200:
+        description: Marcadores encontrados ou registro criado com sucesso.
+      400:
+        description: Formato de data enviado incorreto.
+      401:
+        description: Acesso negado ou usuário não autenticado.
+
+  put:
+    tags: [Marcadores]
+    summary: Atualizar marcador
+    description: Atualiza um marcador específico do usuário autenticado na data informada.
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+              - date
+              - valor
+              - marcador
+            properties:
+              date:
+                type: string
+                description: Data do registro que será atualizado.
+                example: "2026-12-08"
+              valor:
+                type: number
+                description: Novo valor do marcador.
+                example: 95
+              marcador:
+                type: integer
+                description: (1) Glicemia (2) Pressão sistólica (3) Pressão diastólica (4) Peso.
+                example: 1
+    responses:
+      200:
+        description: Marcador atualizado com sucesso.
+      400:
+        description: Valor vazio ou identificador de marcador inválido.
+      401:
+        description: Acesso negado ou usuário não autenticado.
+      404:
+        description: Marcador não encontrado para a data informada.

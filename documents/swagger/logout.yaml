@@ -1,0 +1,10 @@
+/api/logout:
+  get:
+    tags: [Autenticação]
+    summary: Logout
+    description: Efetua a retirada do token e saída da plataforma.
+    responses:
+      200:
+        description: Token removido com sucesso!
+      404:
+        description: Token não foi encontrado!

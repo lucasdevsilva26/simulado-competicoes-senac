@@ -1,0 +1,60 @@
+/api/signon:
+  post:
+    tags: [Autenticação]
+    summary: Signon
+    description: Verifica credenciais enviadas e cria um usuário junto à adição de um token de acesso em seus Cookies.
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+              - user
+            properties:
+              user:
+                type: object
+                required:
+                  - tipo
+                  - nome
+                  - email
+                  - senha
+                  - cpf
+                  - telefone
+                  - endereco
+                properties:
+                  tipo:
+                    type: integer
+                    description: (1) Paciente (2) Profissional
+                    example: 1
+                  nome:
+                    type: string
+                    description: Digite seu nome
+                    example: João Silva
+                  email:
+                    type: string
+                    description: Digite seu email
+                    example: joao@email.com
+                  senha:
+                    type: string
+                    description: Digite sua senha
+                    example: senha123
+                  cpf:
+                    type: string
+                    description: Digite seu CPF
+                    example: "12345678900"
+                  telefone:
+                    type: string
+                    description: Digite seu número de telefone
+                    example: "82999999999"
+                  endereco:
+                    type: string
+                    description: Digite seu endereço
+                    example: Rua das Flores, 123
+    responses:
+      200:
+        description: Cliente autenticado, acesso liberado.
+      400:
+        description: Um ou mais dados enviados inválidos.
+      409:
+        description: E-mail ou CPF já cadastrado.

@@ -1,0 +1,33 @@
+/api/agendamentos:
+  get:
+    tags: [Agendamentos]
+    summary: Listar profissionais disponíveis
+    description: Verifica a autenticação do usuário e retorna os profissionais disponíveis para agendamento.
+    responses:
+      200:
+        description: Profissionais encontrados e retornados.
+      401:
+        description: Acesso negado. Token inválido ou sessão inexistente.
+
+  post:
+    tags: [Agendamentos]
+    summary: Listar consultas disponíveis
+    description: Verifica a autenticação do usuário e retorna as consultas vinculadas ao profissional informado.
+    requestBody:
+      required: true
+      content:
+        application/json:
+          schema:
+            type: object
+            required:
+              - profissional_id
+            properties:
+              profissional_id:
+                type: integer
+                description: ID do profissional selecionado.
+                example: 1
+    responses:
+      200:
+        description: Consultas encontradas ou lista de consultas vazia.
+      401:
+        description: Acesso negado. Token inválido ou sessão inexistente.

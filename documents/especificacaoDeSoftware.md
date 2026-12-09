@@ -31,20 +31,25 @@
 - Existem dois tipos de usuário. (Profissional e Paciente)
 - O agendamento de consultas permite escolher qual profissional deverá atender o paciente.
 - Será necessário armazenar e visualizar todos os marcadores de saúde, mesmo aqueles de dias anteriores.
+- Os conteúdos educativos serão disponibilizados apenas após acessar a plaataforma com uma conta autenticada.
 
 ### Suposições
 
 - A escolha do tipo de usuário será durante o cadastro.
 - Os marcadores de saúde serão: Glicemia, Pressão e Peso.
 - O valor, endereço e horário do atendimento deverá ser visível para o paciente e profissional escolhido.
+- O paciente poderá agendar e armazenar mais de uma consulta em seu perfil.
 
 ### Dúvidas
 
 - É necessário reservar o horário de atendimento antes do paciente marcar a consulta?
 - Haverá um aviso caso os marcadores estejam acima ou abaixo do aceitável?
 - O profissional deverá fornecer um meio de contato além das outras informações presentes no comprovante de consulta agendada?
+- É importante poder alterar o tipo de usuário, de forma opcinal, após criar a conta?
 
 ## Requisitos Funcionais e Não Funcionais
+
+- Todos os requisitos desta seção são de <u>**Alta Prioridade.**</u>
 
 ### Funcionais
 

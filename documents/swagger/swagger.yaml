@@ -1,0 +1,8 @@
+/api/swagger:
+  get:
+    tags: [Swagger]
+    summary: Swagger
+    description: Retorna o swaggerSpec.
+    responses:
+      200:
+        description: swaggerSpec retornado com sucesso.
