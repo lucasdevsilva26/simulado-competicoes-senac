@@ -1,6 +1,25 @@
 @import "tailwindcss";
 
 :root {
+  /* BACKGROUND COLORS */
+  --bgColor1: var(--color-gray-100);
+  --bgColor2: var(--color-gray-200);
+  --bgColor3: var(--color-gray-400);
+  --bgColor4: var(--color-gray-500);
+  --bgColor5: var(--color-gray-600);
+  --bgColor6: var(--color-gray-900);
+  /* TEXT COLORS */
+  --txtColor1: var(--color-gray-100);
+  --txtColor2: var(--color-gray-200);
+  --txtColor3: var(--color-gray-400);
+  --txtColor4: var(--color-gray-500);
+  --txtColor5: var(--color-gray-600);
+  --txtColor6: var(--color-gray-900);
+  /* OTHER COLORS */
+  --correctColor: var(--color-green-500);
+  --errorColor: var(--color-red-500);
+  --mainColor: var(--color-blue-500);
+  --linkColor: var(--color-purple-500);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -8,4 +27,19 @@
 
 body {
   font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  cursor: pointer;
+}
+button:hover {
+  transform: scale(95%);
+  filter: brightness(85%);
+  transition: 0.5s ease;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  display: none !important;
+  appearance: none !important;
+  width: 0 !important;
 }

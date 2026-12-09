@@ -265,3 +265,27 @@ Link do Repositório do GitHub: https://github.com/lucasdevsilva26/simulado-comp
     <img src="./documents/public/tutorialImages/step21.png" width="500px">
 
 ---
+
+### Como conectar o banco de dados do Docker no projeto
+
+---
+
+- Abra o projeto no VSCode e crie na raiz do projeto um arquivo chamado **.env.local**:
+
+    <img src="./documents/public/tutorialImages/step22.png" width="500px">
+
+---
+
+- Ao acessar preencha o **.env.local** com os sequintes dados:
+
+    <img src="./documents/public/tutorialImages/step23.png" width="500px">
+
+---
+
+### Como inicializar o projeto localmente:
+
+- Agora inicialize o terminal do VsCode e execute o comando `npm run dev`:
+
+    <img src="./documents/public/tutorialImages/step24.png" width="500px">
+
+---
