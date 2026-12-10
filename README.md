@@ -8,6 +8,10 @@ A Vida+Fácil é uma plataforma da startup fictícia chamada InovaVida Digital, 
 
 https://www.figma.com/design/xVKcUOTdsEkFuxTy3qpzpV/Simulado-Competi%C3%A7%C3%B5es-Senac?node-id=5504-57&t=QEsJ1yK3FQNdbuKT-1
 
+## Link do Projeto Hospedado
+
+https://simulado-competicoes-senac-4vih4olmw.vercel.app
+
 ## Tecnologias Utilizadas
 
 ### Figma
