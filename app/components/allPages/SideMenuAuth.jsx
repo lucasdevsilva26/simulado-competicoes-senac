@@ -15,7 +15,7 @@ export default function SideMenuAuth({ state, stateSet }) {
   return (
     <aside
       className={
-        "flex flex-col gap-5 w-100 px-10 py-20 h-screen bg-(--bgColor1) border-l-4 border-(--mainColor) fixed top-0 right-0 duration-1000 z-2 " +
+        "flex flex-col gap-5 w-100 px-10 py-20 h-screen bg-(--bgColor1) border-l-4 border-(--mainColor) fixed top-0 right-0 duration-1000 z-100 " +
         (state ? "" : "translate-x-full opacity-0")
       }
     >
