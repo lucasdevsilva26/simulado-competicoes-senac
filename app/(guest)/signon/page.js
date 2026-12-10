@@ -5,7 +5,7 @@ import SignonForm from "../../components/allPages/SignonForm";
 export default function Home() {
   return (
     <PageDiv>
-      <PageMain className={"items-center! justify-center!"}>
+      <PageMain className={"items-center! justify-center! p-4"}>
         <SignonForm />
       </PageMain>
     </PageDiv>

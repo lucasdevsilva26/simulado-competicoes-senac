@@ -3,8 +3,9 @@ import Header from "./Header";
 import P from "./P";
 import { verifyToken } from "../../../lib/auth";
 import { redirect } from "next/navigation";
+import Footer from "./Footer";
 
-async function Content({ children, className, auth }) {
+async function Content({ children, className, auth = false }) {
   const sessao = await verifyToken();
 
   if (auth && !sessao) {
@@ -20,8 +21,9 @@ async function Content({ children, className, auth }) {
         className
       }
     >
-      <Header auth={auth} />
+      <Header auth={auth} sessao={sessao} />
       {children}
+      <Footer />
     </div>
   );
 }

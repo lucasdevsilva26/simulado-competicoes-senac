@@ -8,7 +8,7 @@ import { useState } from "react";
 import SideMenuGuest from "./SideMenuGuest";
 import SideMenuAuth from "./SideMenuAuth";
 
-export default function Header(auth) {
+export default function Header({ auth, sessao }) {
   const [sideMenuState, sideMenuStateSet] = useState(false);
 
   return (
@@ -22,8 +22,8 @@ export default function Header(auth) {
         <Image
           src={"/logo-branca.png"}
           alt="Logo da plataforma Vida+Fácil"
-          width={1000}
-          height={1000}
+          width={100}
+          height={100}
           loading="eager"
           className="w-25! h-25! object-cover"
         />
@@ -39,7 +39,7 @@ export default function Header(auth) {
         />
       </button>
 
-      {auth ? (
+      {auth && sessao ? (
         <SideMenuAuth state={sideMenuState} stateSet={sideMenuStateSet} />
       ) : (
         <SideMenuGuest state={sideMenuState} stateSet={sideMenuStateSet} />

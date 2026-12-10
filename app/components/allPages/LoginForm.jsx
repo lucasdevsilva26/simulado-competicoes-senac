@@ -3,7 +3,6 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faRightToBracket } from "@fortawesome/free-solid-svg-icons";
 import H1 from "./H1";
-import Link from "next/link";
 import { useState } from "react";
 import { redirect } from "next/navigation";
 
@@ -13,7 +12,7 @@ export default function LoginForm() {
 
   return (
     <form
-      className="flex flex-col w-125 p-4 gap-8 h-max border-3 border-(--mainColor) rounded-xl"
+      className="flex flex-col w-full max-w-100 p-4 gap-8 h-max border-3 border-(--mainColor) rounded-xl"
       onSubmit={async (e) => {
         e.preventDefault();
 
@@ -85,9 +84,14 @@ export default function LoginForm() {
           Entrar
         </button>
 
-        <Link href={"/signon"} className="text-(--linkColor)">
+        <button
+          className="text-(--linkColor)"
+          onClick={() => {
+            redirect("/signon");
+          }}
+        >
           Não tem uma conta? Clique aqui
-        </Link>
+        </button>
       </div>
     </form>
   );

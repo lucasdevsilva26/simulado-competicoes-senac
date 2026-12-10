@@ -7,6 +7,7 @@ import {
   faCalendar,
   faNotesMedical,
   faPencil,
+  faPlus,
 } from "@fortawesome/free-solid-svg-icons";
 import { useEffect, useRef, useState } from "react";
 import H2 from "../allPages/H2";
@@ -53,7 +54,7 @@ export default function LandingSection1() {
   }, [date]);
 
   return (
-    <section className="flex flex-col items-center py-10 gap-5">
+    <section className="flex flex-col items-center w-full px-4 py-10 gap-5">
       <div className="flex flex-col items-center justify-center gap-5 text-(--mainColor)">
         <FontAwesomeIcon
           icon={faNotesMedical}
@@ -130,6 +131,7 @@ export default function LandingSection1() {
                 id="marcador"
                 value={marcadorSelected}
                 onChange={(e) => marcadorSelectedSet(e.target.value)}
+                className="w-full text-ellipsis overflow-hidden"
               >
                 <option value="1">Glicemia</option>
                 <option value="2">Pressão Sistólica</option>
@@ -153,13 +155,29 @@ export default function LandingSection1() {
 
           <button
             type="submit"
-            className="flex items-center justify-center gap-2 w-full py-2 bg-(--mainColor) text-(--bgColor1) rounded-md"
+            className={
+              "flex items-center justify-center gap-2 w-full py-2 rounded-md font-extrabold duration-1000 " +
+              (![glicemia, sistolica, diastolica, peso][marcadorSelected - 1]
+                ? "bg-(--correctColor) text-(--txtColor6)"
+                : "bg-(--mainColor) text-(--txtColor1)")
+            }
           >
             <FontAwesomeIcon
-              icon={faPencil}
-              className="w-5! h-5! text-(--bgColor1)"
+              icon={
+                ![glicemia, sistolica, diastolica, peso][marcadorSelected - 1]
+                  ? faPlus
+                  : faPencil
+              }
+              className={
+                "w-5! h-5!" +
+                (![glicemia, sistolica, diastolica, peso][marcadorSelected - 1]
+                  ? "text-(--txtColor6)!"
+                  : "text-(--bgColor1)")
+              }
             />
-            Editar
+            {![glicemia, sistolica, diastolica, peso][marcadorSelected - 1]
+              ? "Adicionar"
+              : "Editar"}
           </button>
         </div>
       </form>

@@ -5,7 +5,7 @@ import LoginForm from "../../components/allPages/LoginForm";
 export default function Home() {
   return (
     <PageDiv>
-      <PageMain className={"items-center! justify-center!"}>
+      <PageMain className={"items-center! justify-center! p-4"}>
         <LoginForm />
       </PageMain>
     </PageDiv>

@@ -3,12 +3,10 @@
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
   faPenToSquare,
-  faRightToBracket,
   faUser,
   faUserNurse,
 } from "@fortawesome/free-solid-svg-icons";
 import H1 from "./H1";
-import Link from "next/link";
 import { useState } from "react";
 import { redirect } from "next/navigation";
 import P from "./P";
@@ -25,7 +23,7 @@ export default function SignonForm() {
 
   return (
     <form
-      className="flex flex-col w-125 p-4 gap-8 h-max border-3 border-(--mainColor) rounded-xl"
+      className="flex flex-col w-full max-w-100 p-4 gap-8 h-max border-3 mt-4 border-(--mainColor) rounded-xl"
       onSubmit={async (e) => {
         e.preventDefault();
 
@@ -180,7 +178,7 @@ export default function SignonForm() {
         <div className="flex flex-col gap-2">
           <div
             className={
-              "w-100 h-10 border-3 border-(--mainColor) rounded-full relative duration-1000 cursor-pointer " +
+              "w-full h-10 border-3 border-(--mainColor) rounded-full relative duration-1000 cursor-pointer " +
               (tipo === 2 ? "border-(--correctColor)!" : "")
             }
             onClick={() => tipoSet(tipo === 1 ? 2 : 1)}
@@ -196,13 +194,13 @@ export default function SignonForm() {
 
             <div
               className={
-                "w-85 h-2 rounded-full bg-(--mainColor) absolute left-1/2 top-1/2 -translate-1/2 z-1 duration-1000 " +
+                "w-85/100 h-2 rounded-full bg-(--mainColor) absolute left-1/2 top-1/2 -translate-1/2 z-1 duration-1000 " +
                 (tipo === 2 ? "bg-(--correctColor)!" : "")
               }
             />
           </div>
 
-          <div className="flex items-center justify-between">
+          <div className="flex flex-wrap items-center justify-between">
             <P
               className={"flex items-center justify-center text-(--mainColor)"}
             >
@@ -238,9 +236,14 @@ export default function SignonForm() {
           Entrar
         </button>
 
-        <Link href={"/signon"} className="text-(--linkColor)">
+        <button
+          className="text-(--linkColor)"
+          onClick={() => {
+            redirect("/login");
+          }}
+        >
           Não tem uma conta? Clique aqui
-        </Link>
+        </button>
       </div>
     </form>
   );
